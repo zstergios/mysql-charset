@@ -36,3 +36,5 @@ SET foreign_key_checks = 1;
 
 Note: make sure to remove: "Enter password:" and the first ALTER TABLE line from the output.
 
+
+<!-- last maintained: 2026-12-02 -->
